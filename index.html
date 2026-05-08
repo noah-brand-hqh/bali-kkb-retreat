@@ -1,0 +1,1715 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>巴厘岛 · 龟乐岛之旅 ｜ Noah Wealth Private Discovery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Noto+Serif+SC:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@200;300;400;500;600&family=Manrope:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0d1f2d;
+    --ink-deep: #08151f;
+    --ink-soft: #1a3245;
+    --parchment: #f4ebd9;
+    --cream: #faf6ed;
+    --cream-warm: #ede2c9;
+    --gold: #b8945f;
+    --gold-light: #d4b078;
+    --gold-deep: #8c6f43;
+    --coral: #c4624c;
+    --jade: #4a6b5d;
+    --text-dark: #1f1f1f;
+    --text-muted: #6e655a;
+    --rule: rgba(184, 148, 95, 0.35);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Noto Sans SC', 'Manrope', -apple-system, sans-serif;
+    color: var(--text-dark);
+    background: var(--cream);
+    line-height: 1.7;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  .serif-en { font-family: 'Cormorant Garamond', serif; font-weight: 400; }
+  .serif-cn { font-family: 'Noto Serif SC', serif; }
+  .sans-cn { font-family: 'Noto Sans SC', sans-serif; }
+
+  ::selection { background: var(--gold); color: var(--cream); }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    background:
+      linear-gradient(180deg, rgba(8, 21, 31, 0.45) 0%, rgba(8, 21, 31, 0.65) 60%, rgba(8, 21, 31, 0.92) 100%),
+      url('https://images.unsplash.com/photo-1591624197700-6fc997314981?auto=format&fit=crop&w=2400&q=85') center/cover;
+    color: var(--cream);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 3.5rem 6vw 4rem;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 80%, rgba(184, 148, 95, 0.12) 0%, transparent 40%),
+      radial-gradient(circle at 80% 20%, rgba(196, 98, 76, 0.08) 0%, transparent 50%);
+    pointer-events: none;
+  }
+
+  .hero-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    z-index: 2;
+    border-bottom: 1px solid rgba(244, 235, 217, 0.18);
+    padding-bottom: 2rem;
+  }
+
+  .brand-mark {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .brand-mark .lead {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 1.4rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  .brand-mark .sub {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 0.9rem;
+    letter-spacing: 0.3em;
+    color: rgba(244, 235, 217, 0.7);
+  }
+
+  .hero-meta {
+    text-align: right;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    letter-spacing: 0.05em;
+    color: rgba(244, 235, 217, 0.7);
+    line-height: 1.8;
+  }
+
+  .hero-meta strong {
+    display: block;
+    font-style: normal;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+    color: var(--gold-light);
+    margin-bottom: 0.3rem;
+  }
+
+  .hero-center {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 4rem 0;
+    animation: fadeUp 1.4s ease-out 0.3s both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-eyebrow {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--gold-light);
+    letter-spacing: 0.04em;
+    margin-bottom: 2.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero h1 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 300;
+    font-size: clamp(3rem, 8vw, 7rem);
+    line-height: 1.05;
+    letter-spacing: 0.04em;
+    margin-bottom: 1rem;
+    color: var(--cream);
+  }
+
+  .hero h1 .em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--gold-light);
+    display: block;
+    font-size: 0.55em;
+    letter-spacing: 0.06em;
+    margin-top: 1.2rem;
+  }
+
+  .hero-tagline {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: clamp(1.15rem, 1.6vw, 1.5rem);
+    color: rgba(244, 235, 217, 0.85);
+    max-width: 640px;
+    line-height: 1.6;
+    margin-top: 3rem;
+    border-left: 2px solid var(--gold);
+    padding-left: 1.5rem;
+  }
+
+  .hero-bottom {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    border-top: 1px solid rgba(244, 235, 217, 0.18);
+    padding-top: 2.5rem;
+  }
+
+  .hero-stat {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hero-stat .label {
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 0.6rem;
+    font-weight: 400;
+  }
+
+  .hero-stat .value {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    color: var(--cream);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+  }
+
+  /* ============ INTRO ============ */
+  .intro {
+    background: var(--cream);
+    padding: 8rem 6vw;
+    position: relative;
+  }
+
+  .intro::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold) 50%, transparent);
+  }
+
+  .intro-grid {
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .intro-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .intro-mark::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  .intro h2 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 400;
+    font-size: clamp(2.2rem, 4vw, 3.4rem);
+    line-height: 1.25;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+
+  .intro h2 .accent {
+    color: var(--gold-deep);
+    font-style: normal;
+  }
+
+  .intro-body {
+    font-size: 1.05rem;
+    line-height: 1.95;
+    color: var(--text-dark);
+  }
+
+  .intro-body p { margin-bottom: 1.5rem; }
+
+  .intro-body .lead-cap::first-letter {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4em;
+    float: left;
+    line-height: 0.85;
+    margin: 0.1em 0.1em 0 -0.05em;
+    color: var(--gold-deep);
+    font-weight: 400;
+  }
+
+  .intro-pull {
+    border-left: 3px solid var(--gold);
+    padding-left: 1.8rem;
+    margin: 2.5rem 0;
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 400;
+    font-size: 1.15rem;
+    color: var(--ink);
+    font-style: italic;
+    line-height: 1.7;
+  }
+
+  /* ============ HOTEL ============ */
+  .hotel {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 7rem 6vw;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hotel::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=2000&q=80') center/cover;
+    opacity: 0.18;
+    mix-blend-mode: luminosity;
+  }
+
+  .hotel-inner {
+    position: relative;
+    max-width: 1280px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .hotel-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 1.2rem;
+  }
+
+  .hotel h3 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 300;
+    font-size: clamp(2.4rem, 4.5vw, 3.8rem);
+    line-height: 1.15;
+    margin-bottom: 0.4rem;
+    color: var(--cream);
+    letter-spacing: 0.02em;
+  }
+
+  .hotel h3 .en {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.55em;
+    color: var(--gold-light);
+    font-weight: 400;
+    margin-top: 0.5rem;
+    letter-spacing: 0.04em;
+  }
+
+  .hotel-body {
+    font-size: 1.02rem;
+    line-height: 1.9;
+    color: rgba(244, 235, 217, 0.85);
+  }
+
+  .hotel-body p { margin-bottom: 1.4rem; }
+
+  .hotel-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    margin-top: 2.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid rgba(184, 148, 95, 0.3);
+  }
+
+  .feature-item .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: 2.6rem;
+    color: var(--gold-light);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+
+  .feature-item .desc {
+    font-size: 0.85rem;
+    letter-spacing: 0.05em;
+    color: rgba(244, 235, 217, 0.7);
+    line-height: 1.5;
+  }
+
+  /* ============ DAY SECTIONS ============ */
+  .day-section {
+    padding: 7rem 6vw;
+    position: relative;
+  }
+
+  .day-1 { background: var(--cream); }
+  .day-2 { background: var(--parchment); }
+  .day-3 { background: var(--cream-warm); }
+
+  .day-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .day-header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 3rem;
+    align-items: end;
+    margin-bottom: 4rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .day-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: clamp(7rem, 14vw, 12rem);
+    line-height: 0.85;
+    color: var(--gold);
+    letter-spacing: -0.02em;
+  }
+
+  .day-number .label {
+    display: block;
+    font-size: 0.12em;
+    letter-spacing: 0.4em;
+    color: var(--text-muted);
+    margin-bottom: 1.5rem;
+    margin-left: 0.3rem;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+
+  .day-title-wrap {
+    padding-bottom: 1rem;
+  }
+
+  .day-date {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    letter-spacing: 0.15em;
+    color: var(--gold-deep);
+    margin-bottom: 0.8rem;
+    text-transform: uppercase;
+  }
+
+  .day-title {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 400;
+    font-size: clamp(1.8rem, 3.2vw, 2.6rem);
+    line-height: 1.25;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+
+  .day-title .en {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.6em;
+    color: var(--gold-deep);
+    font-weight: 400;
+    margin-top: 0.5rem;
+  }
+
+  /* ============ TIMELINE ============ */
+  .timeline {
+    margin-top: 3rem;
+  }
+
+  .timeline-block {
+    margin-bottom: 3rem;
+  }
+
+  .timeline-block-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .timeline-block-title::before {
+    content: '◆';
+    color: var(--gold);
+    font-size: 0.6em;
+  }
+
+  .timeline-block-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+
+  .timeline-row {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 2.5rem;
+    padding: 1.8rem 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: start;
+  }
+
+  .timeline-time {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+    color: var(--ink);
+    letter-spacing: 0.05em;
+    padding-top: 0.2rem;
+  }
+
+  .timeline-time .day-tag {
+    display: block;
+    font-family: 'Manrope', sans-serif;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-top: 0.3rem;
+  }
+
+  .timeline-content h4 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+    line-height: 1.4;
+  }
+
+  .timeline-content h4 .en {
+    color: var(--gold-deep);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+  }
+
+  .timeline-content p {
+    color: var(--text-dark);
+    line-height: 1.85;
+    font-size: 0.98rem;
+  }
+
+  .timeline-content p + p { margin-top: 0.6rem; }
+
+  .timeline-content ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 0.8rem;
+  }
+
+  .timeline-content li {
+    padding-left: 1.4rem;
+    position: relative;
+    margin-bottom: 0.5rem;
+    line-height: 1.7;
+    font-size: 0.95rem;
+  }
+
+  .timeline-content li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+  }
+
+  .timeline-tip {
+    margin-top: 1rem;
+    padding: 0.9rem 1.2rem;
+    background: rgba(184, 148, 95, 0.08);
+    border-left: 2px solid var(--gold);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  /* ============ DUAL CHOICE ============ */
+  .choice-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+
+  .choice-card {
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid var(--rule);
+    padding: 2.5rem 2rem;
+    position: relative;
+  }
+
+  .choice-card.recommended::before {
+    content: 'Recommended';
+    position: absolute;
+    top: -10px;
+    left: 1.5rem;
+    background: var(--ink);
+    color: var(--gold-light);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.8rem;
+    padding: 0.2rem 0.8rem;
+    letter-spacing: 0.15em;
+  }
+
+  .choice-tag {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    letter-spacing: 0.2em;
+    color: var(--gold-deep);
+    text-transform: uppercase;
+    margin-bottom: 0.6rem;
+  }
+
+  .choice-card h4 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 1.35rem;
+    color: var(--ink);
+    margin-bottom: 1.2rem;
+    font-weight: 500;
+  }
+
+  .choice-card ul { list-style: none; }
+  .choice-card li {
+    padding: 0.5rem 0;
+    border-bottom: 1px dotted var(--rule);
+    font-size: 0.92rem;
+    color: var(--text-dark);
+    display: flex;
+    gap: 1rem;
+  }
+  .choice-card li:last-child { border-bottom: none; }
+  .choice-card li .t {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    color: var(--gold-deep);
+    flex-shrink: 0;
+    width: 50px;
+  }
+
+  /* ============ SEZ STATS ============ */
+  .sez-stats {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 3rem;
+    margin: 2.5rem 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+    position: relative;
+  }
+
+  .sez-stats::before {
+    content: 'KURA KURA BALI · SEZ AT A GLANCE';
+    position: absolute;
+    top: -10px;
+    left: 2rem;
+    background: var(--ink);
+    padding: 0 1rem;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.78rem;
+    letter-spacing: 0.25em;
+    color: var(--gold-light);
+  }
+
+  .sez-stat {
+    text-align: center;
+    border-right: 1px solid rgba(184, 148, 95, 0.3);
+    padding: 0 1rem;
+  }
+  .sez-stat:last-child { border-right: none; }
+
+  .sez-stat .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 300;
+    font-size: 2.6rem;
+    color: var(--gold-light);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .sez-stat .desc {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+    color: rgba(244, 235, 217, 0.75);
+    line-height: 1.5;
+  }
+
+  /* ============ DAY 3 ROUTES ============ */
+  .routes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .route-card {
+    background: var(--cream);
+    padding: 2.2rem 1.8rem;
+    border: 1px solid var(--rule);
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .route-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -20px rgba(13, 31, 45, 0.25);
+    border-color: var(--gold);
+  }
+
+  .route-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    color: var(--gold-deep);
+    letter-spacing: 0.15em;
+    margin-bottom: 1rem;
+  }
+
+  .route-card h4 {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 1.3rem;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+
+  .route-duration {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    margin-bottom: 1.2rem;
+    letter-spacing: 0.05em;
+  }
+
+  .route-card p {
+    font-size: 0.93rem;
+    line-height: 1.75;
+    color: var(--text-dark);
+  }
+
+  /* ============ HIGHLIGHTS ============ */
+  .highlights {
+    background: var(--ink-deep);
+    color: var(--cream);
+    padding: 7rem 6vw;
+    position: relative;
+  }
+
+  .highlights-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .highlights-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .highlights-mark::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgba(184, 148, 95, 0.3);
+  }
+
+  .highlights h3 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 300;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    margin-bottom: 4rem;
+    line-height: 1.2;
+    max-width: 900px;
+  }
+
+  .highlights h3 .en {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.55em;
+    color: var(--gold-light);
+    margin-top: 0.6rem;
+  }
+
+  .highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+  }
+
+  .highlight-item {
+    padding: 2.5rem 2rem;
+    border-right: 1px solid rgba(184, 148, 95, 0.2);
+    border-bottom: 1px solid rgba(184, 148, 95, 0.2);
+  }
+
+  .highlight-item:nth-child(3n) { border-right: none; }
+  .highlight-item:nth-last-child(-n+3) { border-bottom: none; }
+
+  .highlight-icon {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: var(--gold-light);
+    margin-bottom: 1rem;
+    display: block;
+    font-style: italic;
+  }
+
+  .highlight-item h5 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    color: var(--cream);
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.05em;
+  }
+
+  .highlight-item p {
+    font-size: 0.9rem;
+    color: rgba(244, 235, 217, 0.7);
+    line-height: 1.7;
+  }
+
+  /* ============ CONFIRMATION ============ */
+  .confirm {
+    background: var(--cream);
+    padding: 7rem 6vw;
+  }
+
+  .confirm-inner {
+    max-width: 980px;
+    margin: 0 auto;
+  }
+
+  .confirm-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .confirm h3 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 400;
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+
+  .confirm-sub {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-bottom: 4rem;
+  }
+
+  .confirm-list {
+    counter-reset: confirmNum;
+    list-style: none;
+  }
+
+  .confirm-list li {
+    counter-increment: confirmNum;
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 2rem;
+    padding: 1.8rem 0;
+    border-bottom: 1px solid var(--rule);
+    align-items: start;
+  }
+
+  .confirm-list li::before {
+    content: counter(confirmNum, decimal-leading-zero);
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.6rem;
+    color: var(--gold);
+    line-height: 1;
+    padding-top: 0.2rem;
+  }
+
+  .confirm-list li h5 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    color: var(--ink);
+    margin-bottom: 0.4rem;
+  }
+
+  .confirm-list li p {
+    font-size: 0.93rem;
+    color: var(--text-muted);
+    line-height: 1.7;
+  }
+
+  /* ============ FOOTER ============ */
+  footer {
+    background: var(--ink);
+    color: rgba(244, 235, 217, 0.6);
+    padding: 4rem 6vw 2.5rem;
+    text-align: center;
+  }
+
+  footer .footer-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 1.6rem;
+    letter-spacing: 0.2em;
+    color: var(--gold-light);
+    margin-bottom: 0.5rem;
+  }
+
+  footer .footer-cn {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.3em;
+    color: rgba(244, 235, 217, 0.65);
+    margin-bottom: 2.5rem;
+  }
+
+  footer .footer-rule {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 0 auto 2rem;
+  }
+
+  footer .footer-meta {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: rgba(244, 235, 217, 0.5);
+  }
+
+  /* ============ TRAVEL LOGISTICS ============ */
+  .logistics {
+    background: var(--cream);
+    padding: 7rem 6vw;
+    position: relative;
+  }
+
+  .logistics::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold) 50%, transparent);
+  }
+
+  .logistics-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .logistics-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.95rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+    text-align: center;
+  }
+
+  .logistics h3 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 400;
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    line-height: 1.25;
+    text-align: center;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+
+  .logistics-sub {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    margin-top: 1rem;
+    margin-bottom: 4rem;
+    line-height: 1.8;
+  }
+
+  .hotels-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .hotel-card {
+    background: var(--parchment);
+    padding: 2.5rem 2rem;
+    border: 1px solid var(--rule);
+    position: relative;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+
+  .hotel-card.recommended {
+    background: var(--ink);
+    color: var(--cream);
+    border-color: var(--gold);
+  }
+
+  .hotel-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px -20px rgba(13, 31, 45, 0.3);
+  }
+
+  .hotel-tag {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin-bottom: 1rem;
+  }
+
+  .hotel-card.recommended .hotel-tag {
+    color: var(--gold-light);
+  }
+
+  .hotel-name-cn {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 500;
+    font-size: 1.55rem;
+    color: var(--ink);
+    margin-bottom: 0.3rem;
+    letter-spacing: 0.04em;
+  }
+
+  .hotel-card.recommended .hotel-name-cn {
+    color: var(--cream);
+  }
+
+  .hotel-name-en {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--gold-deep);
+    margin-bottom: 1.3rem;
+    letter-spacing: 0.02em;
+  }
+
+  .hotel-card.recommended .hotel-name-en {
+    color: var(--gold-light);
+  }
+
+  .hotel-card p {
+    font-size: 0.93rem;
+    line-height: 1.8;
+    color: var(--text-dark);
+  }
+
+  .hotel-card.recommended p {
+    color: rgba(244, 235, 217, 0.85);
+  }
+
+  .price-tag {
+    margin-top: 1.8rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(184, 148, 95, 0.35);
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .price-label {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 0.85rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  .price-value {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-size: 1.7rem;
+    color: var(--cream);
+    letter-spacing: 0.05em;
+    line-height: 1.1;
+    margin-top: 0.2rem;
+  }
+
+  .price-deadline {
+    font-family: 'Noto Sans SC', sans-serif;
+    font-size: 0.78rem;
+    color: var(--coral);
+    letter-spacing: 0.05em;
+    margin-top: 0.4rem;
+    font-weight: 400;
+  }
+
+  .logistics-notes {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding-top: 3.5rem;
+    border-top: 1px solid var(--rule);
+  }
+
+  .logistics-note {
+    display: grid;
+    grid-template-columns: 50px 1fr;
+    gap: 1.5rem;
+    align-items: start;
+  }
+
+  .note-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    line-height: 1;
+    text-align: center;
+    padding-top: 0.2rem;
+    font-style: italic;
+  }
+
+  .note-content h5 {
+    font-family: 'Noto Serif SC', serif;
+    font-weight: 500;
+    font-size: 1.2rem;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.02em;
+  }
+
+  .note-content h5 .en {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--gold-deep);
+    font-size: 0.9em;
+  }
+
+  .note-content p {
+    font-size: 0.95rem;
+    line-height: 1.85;
+    color: var(--text-dark);
+  }
+
+  /* ============ DAY BANNER IMAGE ============ */
+  .day-banner {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    margin: 0 0 4rem;
+    overflow: hidden;
+    border: 1px solid var(--rule);
+    box-shadow: 0 30px 60px -30px rgba(13, 31, 45, 0.35);
+  }
+
+  .day-banner img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .day-banner:hover img {
+    transform: scale(1.04);
+  }
+
+  .day-banner::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(8, 21, 31, 0) 50%, rgba(8, 21, 31, 0.45) 100%);
+    pointer-events: none;
+  }
+
+  .day-banner .caption {
+    position: absolute;
+    bottom: 1.5rem;
+    left: 2rem;
+    z-index: 2;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1rem;
+    letter-spacing: 0.15em;
+    color: var(--cream);
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  }
+
+  .day-banner .caption::before {
+    content: '— ';
+    color: var(--gold-light);
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 900px) {
+    .hero { padding: 2.5rem 5vw 3rem; }
+    .hero-top { flex-direction: column; gap: 1.5rem; }
+    .hero-meta { text-align: left; }
+    .hero-bottom { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+
+    .intro { padding: 5rem 5vw; }
+    .intro-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+
+    .hotel { padding: 5rem 5vw; }
+    .hotel-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+    .hotel-features { grid-template-columns: 1fr; gap: 1.5rem; }
+
+    .day-section { padding: 5rem 5vw; }
+    .day-header { grid-template-columns: 1fr; gap: 1rem; }
+    .day-number { font-size: 5.5rem; }
+
+    .timeline-row { grid-template-columns: 1fr; gap: 0.5rem; }
+    .timeline-time { font-size: 1.2rem; }
+
+    .choice-grid { grid-template-columns: 1fr; }
+
+    .sez-stats { grid-template-columns: repeat(2, 1fr); padding: 2rem 1.5rem; }
+    .sez-stat { border-right: none; border-bottom: 1px solid rgba(184, 148, 95, 0.2); padding-bottom: 1.5rem; }
+    .sez-stat:nth-last-child(-n+2) { border-bottom: none; }
+
+    .routes-grid { grid-template-columns: 1fr; }
+
+    .highlights { padding: 5rem 5vw; }
+    .highlights-grid { grid-template-columns: 1fr; }
+    .highlight-item { border-right: none !important; border-bottom: 1px solid rgba(184, 148, 95, 0.2) !important; }
+    .highlight-item:last-child { border-bottom: none !important; }
+
+    .confirm { padding: 5rem 5vw; }
+    .confirm-list li { grid-template-columns: 40px 1fr; gap: 1rem; }
+
+    .logistics { padding: 5rem 5vw; }
+    .hotels-grid { grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 3rem; }
+    .logistics-notes { grid-template-columns: 1fr; gap: 2rem; padding-top: 2.5rem; }
+    .logistics-note { grid-template-columns: 40px 1fr; gap: 1rem; }
+
+    .day-banner { height: 220px; margin-bottom: 2.5rem; }
+    .day-banner .caption { bottom: 1rem; left: 1.2rem; font-size: 0.85rem; }
+  }
+
+  /* ============ PRINT ============ */
+  @media print {
+    .hero { min-height: auto; page-break-after: always; }
+    section { page-break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-top">
+    <div class="brand-mark">
+      <span class="lead">Noah Wealth</span>
+      <span class="sub">诺亚财富 · 私享礼遇</span>
+    </div>
+    <div class="hero-meta">
+      <strong>Confidential — VIP Edition</strong>
+      May 21 – 23, 2026<br>
+      Bali, Indonesia
+    </div>
+  </div>
+
+  <div class="hero-center">
+    <div class="hero-eyebrow">A Private Discovery Journey</div>
+    <h1>
+      巴厘岛 · 龟乐岛之旅
+      <span class="em">Kura Kura Bali Investment Retreat</span>
+    </h1>
+    <div class="hero-tagline">
+      在印度洋的怀抱里，<br>
+      预见东南亚下一个国际财富目的地。
+    </div>
+  </div>
+
+  <div class="hero-bottom">
+    <div class="hero-stat">
+      <span class="label">Duration</span>
+      <span class="value">3 Days · 2 Nights</span>
+    </div>
+    <div class="hero-stat">
+      <span class="label">Residence</span>
+      <span class="value">The St. Regis Bali</span>
+    </div>
+    <div class="hero-stat">
+      <span class="label">Discovery</span>
+      <span class="value">Kura Kura SEZ · 498ha</span>
+    </div>
+    <div class="hero-stat">
+      <span class="label">Curated For</span>
+      <span class="value">10 – 20 Guests</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTRO ============ -->
+<section class="intro">
+  <div class="intro-grid">
+    <div>
+      <div class="intro-mark">Prologue 序章</div>
+      <h2>献予 <span class="accent">Noah VIP</span><br>的私享 Bali<br>考察之旅</h2>
+    </div>
+    <div class="intro-body">
+      <p class="lead-cap">巴厘岛唯一面向高净值人群的特别经济区（SEZ）即将进入开放高峰 —— 三菱地所主导的 Grand Outlet 即将落成，首家奢华酒店于 2026 年底揭幕，清华大学东南亚中心、联合国 SDSN、新加坡英华学校已先后入驻。</p>
+      <p>诺亚财富携手 PT BTID 开发集团，于 2026 年 5 月开启南洋华人下一片机遇热土的私享之旅 —— 与开发商主席团同行，于一座由竹建筑、印度洋与红树林共同构筑的岛屿之上，重新理解何为「可持续的财富」。</p>
+      <div class="intro-pull">
+        "如果说过去二十年的亚洲财富故事写在中国香港、新加坡，那么下一章，或许就在这座 498 公顷的龟乐岛上。"
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 1 ============ -->
+<section class="day-section day-1">
+  <div class="day-inner">
+    <div class="day-header">
+      <div class="day-number">
+        <span class="label">Day One</span>
+        01
+      </div>
+      <div class="day-title-wrap">
+        <div class="day-date">May 21 · Wednesday</div>
+        <div class="day-title">
+          抵达 · Noah ARK SG × Lin 氏欢迎晚宴
+          <span class="en">Arrival & Noah ARK SG × Lin Family Welcome Dinner</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-banner">
+      <img src="https://images.unsplash.com/photo-1588625224664-a561c1f5f619?auto=format&fit=crop&w=2000&q=85" alt="Uluwatu Bali Sunset" loading="lazy">
+      <div class="caption">Pura Luhur Uluwatu, Bali · Where the journey begins</div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-row">
+        <div class="timeline-time">
+          全天
+          <span class="day-tag">All day</span>
+        </div>
+        <div class="timeline-content">
+          <h4>分头接机 · 商务车专属接送 <span class="en">/ Private Arrivals</span></h4>
+          <p>客人按各自航班抵达 Ngurah Rai 国际机场（DPS），诺亚团队按航班分批安排 Mercedes 商务车点对点接送，专车直送 The St. Regis Bali Resort，办理入住。</p>
+        </div>
+      </div>
+
+      <div class="timeline-row">
+        <div class="timeline-time">
+          16:00 — 20:00
+          <span class="day-tag">Welcome</span>
+        </div>
+        <div class="timeline-content">
+          <h4>Noah ARK SG × Lin 氏欢迎晚宴 <span class="en">/ Noah ARK Singapore × Lin Family Welcome Dinner</span></h4>
+          <p>当印度洋将海面染成金色，全团于巴厘岛标志性日落场地共享欢迎晚宴 —— 由 <em>Noah ARK Singapore</em> 与 <em>Lin 氏家族</em>联袂主办，海岸主厨献上印尼海岸季节风味，伴以传统 Gamelan 音乐与 Legong 舞蹈，以一杯香槟为三日私享之旅举杯启程。</p>
+          <div class="timeline-tip">日落黄金时刻约 18:15 · 建议着浅色 Resort Wear · 海风温润，可备薄披肩。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 2 ============ -->
+<section class="day-section day-2">
+  <div class="day-inner">
+    <div class="day-header">
+      <div class="day-number">
+        <span class="label">Day Two</span>
+        02
+      </div>
+      <div class="day-title-wrap">
+        <div class="day-date">May 22 · Thursday</div>
+        <div class="day-title">
+          龟乐岛全日深度考察
+          <span class="en">A Full Day at Kura Kura Bali</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-banner">
+      <img src="https://images.unsplash.com/photo-1704253411849-099f8bff9e4d?auto=format&fit=crop&w=2000&q=85" alt="Bali Temple Purification Ceremony" loading="lazy">
+      <div class="caption">Sacred waters of Bali · A blessing for the journey ahead</div>
+    </div>
+
+    <div class="timeline">
+      <!-- MORNING -->
+      <div class="timeline-block">
+        <div class="timeline-block-title">Morning · 抵岛 · 文化与可持续</div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">
+            10:00
+            <span class="day-tag">Arrival</span>
+          </div>
+          <div class="timeline-content">
+            <h4>Sakenan Temple 祈福仪式 <span class="en">/ Temple Tour & Blessing</span></h4>
+            <p>抵达 <em>Sakenan Temple</em> —— 巴厘岛最古老的印度教寺庙之一，由当地祭司主持迎宾祈福仪式，为客户献上 Bali 古老传统的开光祝福，为整段考察旅程注入精神底色。</p>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">
+            10:45
+            <span class="day-tag">Workshop</span>
+          </div>
+          <div class="timeline-content">
+            <h4>Plastic Workshop ＠ Serangan Village <span class="en">/ Sustainability in Action</span></h4>
+            <p>走进 Serangan 村可持续工坊，亲身体验海洋废弃塑料如何被重新塑造为实用器物与艺术作品 —— 一场关于循环经济与 Tri Hita Karana 哲学的实践教学，理解 Kura Kura Bali 何以成为亚洲首个真正意义上的 ESG 旗舰开发项目。</p>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">
+            11:30
+            <span class="day-tag">Briefing</span>
+          </div>
+          <div class="timeline-content">
+            <h4>UID Bali Campus · Marketing Gallery 项目简介 <span class="en">/ KKB Master Plan Introduction</span></h4>
+            <p>抵达 UID Bali Campus（清华大学东南亚中心 + 联合国 SDSN 共建），于 Marketing Gallery 听 BTID 集团对 Kura Kura Bali 整体项目的总体介绍 —— 498 公顷 SEZ 蓝图、Tri Hita Karana 哲学、25 年税收减免政策、亚洲顶尖投资人共建生态。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LUNCH -->
+      <div class="timeline-row">
+        <div class="timeline-time">
+          12:30
+          <span class="day-tag">Lunch</span>
+        </div>
+        <div class="timeline-content">
+          <h4>Eco-Tent 岛上午宴 <span class="en">/ Lunch at the Eco-Tent</span></h4>
+          <p>于岛上特色 Eco-Tent 享用印尼海岸主厨午宴 —— 帆布顶蓬下，热带绿意与海风环绕，完整呈现 Kura Kura Bali 关于"可持续奢华"的真实日常。</p>
+        </div>
+      </div>
+
+      <!-- AFTERNOON: KURA KURA -->
+      <div class="timeline-block">
+        <div class="timeline-block-title">Afternoon · 龟乐岛深度考察</div>
+
+        <div class="sez-stats">
+          <div class="sez-stat">
+            <div class="num">498</div>
+            <div class="desc">公顷 SEZ 面积<br>Hectares</div>
+          </div>
+          <div class="sez-stat">
+            <div class="num">25</div>
+            <div class="desc">最高 25 年<br>税收减免</div>
+          </div>
+          <div class="sez-stat">
+            <div class="num">$31.8B</div>
+            <div class="desc">至 2052 预测<br>外汇贡献</div>
+          </div>
+          <div class="sez-stat">
+            <div class="num">100K+</div>
+            <div class="desc">直接 + 间接<br>就业岗位</div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">14:00</div>
+          <div class="timeline-content">
+            <h4>Sira Village GOB Site Visit <span class="en">/ Grand Outlet Bali Site</span></h4>
+            <p>实地考察 Sira 村 <em>GOB（Grand Outlet Bali）</em>地块 —— 由日本三菱地所与 BTID 合资开发，约 150 间精品店即将于 2026 年落成，是 SEZ 商业旗舰节点。</p>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">15:00</div>
+          <div class="timeline-content">
+            <h4>Island Tour · Kura Kura Bali 三大地标 <span class="en">/ Landmarks Tour</span></h4>
+            <p>电瓶车 + 步行，依次探访岛屿三大旗舰节点：</p>
+            <ul>
+              <li><strong>① Three Mountains（3M）</strong> — <em>印尼最高竹建筑结构</em>，曾承办 APEC、G20 与 Tri Hita Karana Forum</li>
+              <li><strong>② ACS Bali School</strong> — 新加坡英华学校巴厘分校，全球顶尖 IB 国际学校</li>
+              <li><strong>③ Surf Surf by the Waves（SSBW）</strong> — 海岸亭阁，可参与<em>海龟放生仪式</em>（Tentative）</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">17:00</div>
+          <div class="timeline-content">
+            <h4>闭门讨论 ＠ UID Bali Campus <span class="en">/ Investor Discussion</span></h4>
+            <p>返回 UID Bali Campus 闭门圆桌，与 BTID 主席团、入驻投资人、诺亚研究团队同台对话，深度探讨投资机遇、税务架构与共建路径。</p>
+            <div class="timeline-tip">新加坡家办与地产合伙人专属 · 遵循 Chatham House Rule。</div>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">17:30</div>
+          <div class="timeline-content">
+            <h4>Sunset Jukung Ride / Abode Gallery <span class="en">/ Traditional Bali Boat at Dusk</span></h4>
+            <p>登印尼传统 <em>Jukung 木船</em>（每艘 6 位），于龟乐岛海域迎着印度洋金色日落缓缓巡游；不在船上的客户同时享 <em>Abode 艺术画廊</em>导览与下午茶 —— 两组轮换体验。</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- EVENING -->
+      <div class="timeline-block">
+        <div class="timeline-block-title">Evening · 离岛晚宴</div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">
+            18:30
+            <span class="day-tag">Wrap</span>
+          </div>
+          <div class="timeline-content">
+            <h4>End of KKB Visit · 返回酒店 <span class="en">/ Optional Return to Residence</span></h4>
+            <p>KKB 考察行程圆满结束，可选择返回 The St. Regis Bali Resort 短暂休整、更衣后赴晚宴。</p>
+          </div>
+        </div>
+
+        <div class="timeline-row">
+          <div class="timeline-time">
+            19:30
+            <span class="day-tag">Dinner</span>
+          </div>
+          <div class="timeline-content">
+            <h4>离岛晚宴 <span class="en">/ Offsite Dinner</span></h4>
+            <p>由当地精选的巴厘岛海岸特色餐厅晚宴 —— 选址将根据当日气候、客户偏好与 BTID 高管出席情况于行前最终确认。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DAY 3 ============ -->
+<section class="day-section day-3">
+  <div class="day-inner">
+    <div class="day-header">
+      <div class="day-number">
+        <span class="label">Day Three</span>
+        03
+      </div>
+      <div class="day-title-wrap">
+        <div class="day-date">May 23 · Friday</div>
+        <div class="day-title">
+          可选行程 · A La Carte Discovery
+          <span class="en">Curated Choices for the Final Day</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="day-banner">
+      <img src="https://images.unsplash.com/photo-1743183397253-01971c65865c?auto=format&fit=crop&w=2000&q=85" alt="Bali Beach Tropical Palm Trees" loading="lazy">
+      <div class="caption">Soori Bali Coast · An island of choices</div>
+    </div>
+
+    <p style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.15rem; color: var(--text-muted); max-width: 700px; line-height: 1.7;">
+      五条主题路线 · 客户自选其一 — 行程费用约 RMB 4,000 / 位 起<br>
+      <span style="font-size: 0.9rem; color: var(--gold-deep);">Five Curated Day Trips · Approx. RMB 4,000 per guest</span>
+    </p>
+
+    <div class="routes-grid">
+      <div class="route-card">
+        <div class="route-num">— Route 01 —</div>
+        <h4>巴厘岛文化之旅</h4>
+        <div class="route-duration">Cultural Heritage · 半日 / 全日</div>
+        <p>Uluwatu 悬崖海神庙 + Kecak 圣火舞 + Tirta Empul 圣泉古寺 + Ubud 王宫与传统市集，由资深文化向导随行讲解，深入印度教 Bali 文明的精神肌理。Jimbaran 海湾私人沙滩 Lobster BBQ 午宴。</p>
+      </div>
+      <div class="route-card">
+        <div class="route-num">— Route 02 —</div>
+        <h4>网红体育学校</h4>
+        <div class="route-duration">Sports Academy · 半日</div>
+        <p>探访巴厘岛 Instagram 现象级<em>体育训练营</em>，前 NBA / 网球 / 冲浪职业选手亲自指导的现代化训练基地。可体验私教课、参观训练设施，是高净值家庭子女教育与圈层社交的稀缺窗口。</p>
+      </div>
+      <div class="route-card">
+        <div class="route-num">— Route 03 —</div>
+        <h4>巴厘岛疗愈之旅</h4>
+        <div class="route-duration">Wellness Journey · 全日</div>
+        <p>包车前往 <em>Fivelements Retreat（Mambal）</em> —— 全球 Top 10 心灵疗愈胜地。体验 Sakral 火浴仪式、Plant-Based 养生午宴、Watsu 水中疗愈与 Sound Bath 颂钵浴，回归身心本源。</p>
+      </div>
+      <div class="route-card">
+        <div class="route-num">— Route 04 —</div>
+        <h4>巴厘岛出海体验</h4>
+        <div class="route-duration">Yacht Discovery · 全日</div>
+        <p>登 90 英尺豪华游艇，前往 Nusa Penida / Nusa Lembongan 玻璃水域，浮潜与魔鬼鱼共舞，探访 Kelingking Beach「霸王龙海岸」。船上印尼海鲜午宴 + 落日香槟。</p>
+      </div>
+      <div class="route-card">
+        <div class="route-num">— Route 05 —</div>
+        <h4>巴厘岛 GOLF 体验</h4>
+        <div class="route-duration">Championship Golf · 半日</div>
+        <p><em>Bali National Golf Club</em> —— 印尼第一座由 Robin Nelson 设计的世界级球场，18 洞冠军赛道，距酒店仅 5 分钟车程。已为团组预留 Tee Time，含专业球童 + 球场会所午宴。</p>
+      </div>
+      <div class="route-card" style="background: var(--ink); color: var(--cream); border-color: var(--gold);">
+        <div class="route-num" style="color: var(--gold-light);">— Departure —</div>
+        <h4 style="color: var(--cream);">商务车送机</h4>
+        <div class="route-duration" style="color: rgba(244,235,217,0.6);">Airport Transfer · 按航班</div>
+        <p style="color: rgba(244,235,217,0.85);">行程结束后，按客户航班分批安排 Mercedes 商务车点对点送机，专属管家全程协助，至机场值机柜台，为旅程画上从容句点。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRAVEL LOGISTICS ============ -->
+<section class="logistics">
+  <div class="logistics-inner">
+    <div class="logistics-mark">— Travel Logistics 启程须知 —</div>
+    <h3>敬请提前<br>自行预订机酒</h3>
+    <p class="logistics-sub">
+      Please arrange your own flights & accommodation in advance.<br>
+      The journey begins where we gather.
+    </p>
+
+    <div class="hotels-grid">
+      <div class="hotel-card recommended">
+        <div class="hotel-tag">Recommended · 集合点</div>
+        <div class="hotel-name-cn">瑞吉酒店</div>
+        <div class="hotel-name-en">The St. Regis Bali Resort</div>
+        <p>Nusa Dua 海岸线上 124 间 St. Regis 标志性套房与别墅，环抱亚洲最大的酒店泻湖（约 5,000 ㎡）。每间套房均配备 St. Regis 24 小时管家服务，黄昏可于 Strand Bar 体验百年传承的 Champagne Sabering 仪式。Forbes / AAA 五钻评级，本次旅程的官方集合点。</p>
+        <div class="price-tag">
+          <span class="price-label">套房协议价</span>
+          <span class="price-value">RMB 3,500 / 晚</span>
+          <span class="price-deadline">协议价有效期至 5 月 11 日</span>
+        </div>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-tag">Alternative</div>
+        <div class="hotel-name-cn">凯宾斯基</div>
+        <div class="hotel-name-en">The Apurva Kempinski Bali</div>
+        <p>475 间海景房与别墅，主楼依崖而下、向印度洋徐徐打开，由印尼建筑大师 Budiman Hendropurnomo 设计。内含巴厘岛唯一水族馆海底餐厅 Koral，60% 房型配备私人泳池，被 Travel + Leisure 多次评为亚洲最美酒店之一。</p>
+      </div>
+      <div class="hotel-card">
+        <div class="hotel-tag">Alternative</div>
+        <div class="hotel-name-cn">丽思卡尔顿</div>
+        <div class="hotel-name-en">The Ritz-Carlton, Bali</div>
+        <p>Sawangan 悬崖之上 313 间 Ritz-Carlton 套房与别墅，独享两段私人海滩与南巴厘岛最大的水疗中心。Kemiri 餐厅与 Sky Pool 无边际泳池是度假村心脏，距 Kura Kura Bali 约 35 分钟车程。</p>
+      </div>
+    </div>
+
+    <div class="logistics-notes">
+      <div class="logistics-note">
+        <div class="note-mark">✈</div>
+        <div class="note-content">
+          <h5>航班建议 <span class="en">/ Flight Timing</span></h5>
+          <p>建议预订 <strong>5 月 21 日 15:00 前抵达 Ngurah Rai 国际机场（DPS）</strong>的航班，以便从容办理入住、稍作休整，参与 16:00 启程的 Noah ARK SG × Lin 氏欢迎晚宴。</p>
+        </div>
+      </div>
+      <div class="logistics-note">
+        <div class="note-mark">◆</div>
+        <div class="note-content">
+          <h5>Noah Olive 资管团队同行 <span class="en">/ With You All the Way</span></h5>
+          <p>本次旅程由 <em>Noah Olive 资管团队</em>全程同行 —— 涵盖产品研究、投资策略、家办服务等核心成员，便于客户在考察过程中即时深度对话、获得专业即问即答。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="footer-mark">NOAH WEALTH</div>
+  <div class="footer-cn">诺亚财富 · 私享礼遇</div>
+  <div class="footer-rule"></div>
+  <div class="footer-meta">
+    Kura Kura Bali Investment Retreat<br>
+    May 21 – 23, 2026 · Bali, Indonesia<br>
+    <em>Strictly Confidential · For Invited Guests Only</em>
+  </div>
+</footer>
+
+</body>
+</html>
